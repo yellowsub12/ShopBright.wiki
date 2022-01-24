@@ -2,7 +2,7 @@
 Date: 23/01/2022
 
 Start time - 7:00 p.m.
-End time - 10:00 p.m.
+End time - 9:00 p.m.
 
 Agenda: To formally meet and discuss the requirements for sprint 1.
 
