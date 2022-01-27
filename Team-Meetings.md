@@ -28,11 +28,12 @@ Attendees:
 ### Actions completed:
 * Update the Readme.md: include team member info (real name & GitHub username) Determine which languages and technologies to use.
 * Update the Readme.md: show description, objective, and core features.
-
-### Actions in progress/ to be completed:
 * Create high level user stories for the 3 core features.
 * Create some issues (a few sub-user stories of core features) under the milestone of the next sprint.
 * Do pull requests and review them.
+
+### Actions in progress/ to be completed:
+* None.
 
 ### Important:
 * Meaningful commit descriptions.
